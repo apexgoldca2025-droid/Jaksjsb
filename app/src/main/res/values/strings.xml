@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">PagoSeguro</string>
+    <string name="header_subtitle">Envío directo de comprobantes</string>
+    <string name="security_badge_locked">Destino protegido: %1$s</string>
+    <string name="payment_data_title">Datos para Pago Móvil</string>
+    <string name="copy_all_pago_movil">Copiar datos Pago Móvil</string>
+    <string name="copied_snackbar">Copiado al portapapeles: %1$s</string>
+    <string name="receipt_section_title">Comprobante de Pago</string>
+    <string name="receipt_select_button">Seleccionar imagen (JPG / PNG)</string>
+    <string name="receipt_replace_button">Cambiar imagen</string>
+    <string name="receipt_remove_button">Quitar</string>
+    <string name="receipt_preview_desc">Vista previa del comprobante de pago</string>
+    <string name="submit_button">Enviar Comprobante</string>
+    <string name="sending_button">Enviando comprobante...</string>
+    <string name="best_practices_title">Buenas prácticas y seguridad</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "PagoSeguro",
+  "description": "Portal de envío de comprobantes de pago móvil con validación de imagen, vista previa y envío seguro por correo a destinatario autorizado.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
